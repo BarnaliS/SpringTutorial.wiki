@@ -9,3 +9,9 @@ singletone: only one instance per spring container. By default all beans are sin
 REST- is like SOAP to exchange data with web services
 RESTFul API of Spring is most popular now a days
 Rest COntroller: Controller is a java class which has many annotations . This annotations let know spring what is the URL it is mapping to and what should  happen when request comes to that URL
+
+annotations that spring boot looks for:
+@Component, 
+@Service
+@Controller
+@Repository
